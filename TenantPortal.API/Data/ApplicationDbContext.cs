@@ -9,7 +9,7 @@ namespace TenantPortal.API.Data
 
         }
 
-        public DbSet<Tenant> tenants { get; set; }
+        public DbSet<Tenant> Tenants { get; set; }
         public DbSet<Landlord> Landlords { get; set; }
     }
 }
